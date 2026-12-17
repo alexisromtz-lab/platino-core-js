@@ -1,0 +1,1017 @@
+{
+  "esquema": "platino-core-js/vectores/v1",
+  "procedencia": {
+    "productor": "platino-labs/tools/exportar_vectores_core_js.py",
+    "productor_sha256_16": "b1706fa384d766b5",
+    "platino_core_version": "0.1.3",
+    "python": "3.12.13",
+    "huella_guards": "HUELLA-CORE-GUARDS-20261013"
+  },
+  "constantes": {
+    "PRECISION_BITS": 53,
+    "U_MACH": 1.1102230246251565e-16,
+    "RADIX": 2,
+    "MOTOR": "python3.12·stdlib·float64",
+    "UNIVERSO": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+  },
+  "casos": [
+    {
+      "id": "tol_de_entero[0:0]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 0
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 0.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=0 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_de_entero[1:7]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 7
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 7.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=7 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_de_entero[2:-7]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": -7
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 7.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=-7 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_de_entero[3:9007199254740992]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 9007199254740992
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 9007199254740992.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=9007199254740992 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_de_entero[4:-9007199254740992]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": -9007199254740992
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 9007199254740992.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=-9007199254740992 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_de_entero[5:9007199254740994]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 9007199254740994
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[6:-9007199254740994]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": -9007199254740994
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[7:10000000000000000]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 10000000000000000
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[8:7.5]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": 7.5
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[9:True]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": true
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[10:False]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": false
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[11:'7']",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": "7"
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "tol_de_entero[12:None]",
+      "tipo": "tol_de_entero",
+      "entrada": {
+        "n": null
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "TOL:ENTERO_FUERA_DE_VENTANA"
+      }
+    },
+    {
+      "id": "regla_local_true",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "DOM:OK",
+        "kind": "LOCAL",
+        "predicado": "true",
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": true
+      }
+    },
+    {
+      "id": "regla_local_false",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "DOM:NO_NEGATIVO",
+        "kind": "LOCAL",
+        "predicado": "false",
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "DOM:NO_NEGATIVO",
+        "kind": "LOCAL",
+        "es_forma": false
+      }
+    },
+    {
+      "id": "regla_veraz_no_true",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "DOM:VERAZ",
+        "kind": "LOCAL",
+        "predicado": "truthy",
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "DOM:VERAZ",
+        "kind": "LOCAL",
+        "es_forma": false
+      }
+    },
+    {
+      "id": "regla_excepcion",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "DOM:EXPLOTA",
+        "kind": "RELATIONAL",
+        "predicado": "raise",
+        "es_forma": true
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "DOM:EXPLOTA:EXC",
+        "kind": "RELATIONAL",
+        "es_forma": true
+      }
+    },
+    {
+      "id": "regla_sin_nombre",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "",
+        "kind": "LOCAL",
+        "predicado": "true",
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "RG:nombre"
+      }
+    },
+    {
+      "id": "regla_kind_invalido",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "X",
+        "kind": "OTRO",
+        "predicado": "true",
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "RG:kind"
+      }
+    },
+    {
+      "id": "regla_sin_predicado",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "X",
+        "kind": "LOCAL",
+        "predicado": null,
+        "es_forma": false
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "RG:predicado"
+      }
+    },
+    {
+      "id": "regla_es_forma_no_bool",
+      "tipo": "regla",
+      "entrada": {
+        "nombre": "X",
+        "kind": "LOCAL",
+        "predicado": "true",
+        "es_forma": "no"
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "RG:es_forma"
+      }
+    },
+    {
+      "id": "composite_orden_AB",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "G_ab",
+        "reglas": [
+          {
+            "nombre": "A",
+            "kind": "LOCAL",
+            "predicado": "false",
+            "es_forma": false
+          },
+          {
+            "nombre": "B",
+            "kind": "RELATIONAL",
+            "predicado": "false",
+            "es_forma": false
+          }
+        ]
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "A",
+        "kind": "LOCAL",
+        "es_forma": false,
+        "kind_compuesto": "RELATIONAL",
+        "len": 2,
+        "es_naive": false
+      }
+    },
+    {
+      "id": "composite_orden_BA",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "G_ba",
+        "reglas": [
+          {
+            "nombre": "B",
+            "kind": "RELATIONAL",
+            "predicado": "false",
+            "es_forma": false
+          },
+          {
+            "nombre": "A",
+            "kind": "LOCAL",
+            "predicado": "false",
+            "es_forma": false
+          }
+        ]
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "B",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_compuesto": "RELATIONAL",
+        "len": 2,
+        "es_naive": false
+      }
+    },
+    {
+      "id": "composite_vacia",
+      "tipo": "composite_vacia",
+      "entrada": {},
+      "esperado": {
+        "ok": true,
+        "kind_compuesto": "LOCAL",
+        "len": 0,
+        "es_naive": true,
+        "nombre": "G_naive"
+      }
+    },
+    {
+      "id": "composite_sin_nombre",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "",
+        "reglas": []
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "CG:nombre"
+      }
+    },
+    {
+      "id": "composite_reglas_no_lista",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "G",
+        "reglas": "x"
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "CG:reglas"
+      }
+    },
+    {
+      "id": "composite_regla_sin_evaluar",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "G",
+        "reglas": [
+          7
+        ]
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "CG:regla_sin_evaluar"
+      }
+    },
+    {
+      "id": "composite_es_naive_no_bool",
+      "tipo": "composite",
+      "entrada": {
+        "nombre": "G",
+        "reglas": [],
+        "es_naive": "no"
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "CG:es_naive"
+      }
+    },
+    {
+      "id": "cerca_sin_tol",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 1.0,
+        "prev": 1.0,
+        "tol": null
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:SIN_COTA",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_igual_entero",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 7.0,
+        "prev": 7.0,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_distinto_entero",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 8.0,
+        "prev": 7.0,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:TOL_EXCEDIDA firma[ENTERO n=7 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64]",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_limite_inclusivo",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 1.0,
+        "prev": 1.25,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_fuera_por_poco",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 1.0,
+        "prev": 1.26,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:TOL_EXCEDIDA firma[VECTOR]",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_relativa_dentro",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": true,
+        "cand": 10.0,
+        "prev": 11.0,
+        "tol": {
+          "tol": 0.1,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_relativa_fuera",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": true,
+        "cand": 10.0,
+        "prev": 12.0,
+        "tol": {
+          "tol": 0.1,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:TOL_EXCEDIDA firma[VECTOR]",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_bits_cero",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 1.0,
+        "prev": 1.0,
+        "tol": {
+          "tol": 0.25,
+          "bits": 0,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:SIN_DIGITOS",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_nan",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": "nan",
+        "prev": 1.0,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:NO_COMPARABLE",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_inf",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": "inf",
+        "prev": 1.0,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:CERCA:NO_COMPARABLE",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "cerca_prev_ausente",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "cerca",
+        "nombre": "NUM:CERCA",
+        "relativa": false,
+        "cand": 1.0,
+        "prev": null,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_sin_tol",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": 7.0,
+        "prev": 7.0,
+        "tol": null
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:EXACTO:SIN_COTA",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_tol_no_exacta",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": 7.0,
+        "prev": 7.0,
+        "tol": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:EXACTO:TOL_NO_EXACTA",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_igual",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": 7.0,
+        "prev": 7.0,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_distinto",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": 8.0,
+        "prev": 7.0,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:EXACTO:NO_EXACTO firma[ENTERO n=7 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64]",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_nan",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": "nan",
+        "prev": 7.0,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "causa": "NUM:EXACTO:NO_COMPARABLE",
+        "kind": "RELATIONAL",
+        "es_forma": false,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "exacta_prev_ausente",
+      "tipo": "regla_tol",
+      "entrada": {
+        "operador": "exacta",
+        "nombre": "NUM:EXACTO",
+        "relativa": false,
+        "cand": 7.0,
+        "prev": null,
+        "tol": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "kind_regla": "RELATIONAL"
+      }
+    },
+    {
+      "id": "tol_custom_valida",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.25,
+        "bits": 10,
+        "escala": 1.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": false,
+        "firma": "VECTOR",
+        "universo": "UNIVERSO DECLARADO: vector"
+      }
+    },
+    {
+      "id": "tol_entero_valida",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "entero": 7
+        }
+      },
+      "esperado": {
+        "ok": true,
+        "tol": 0.0,
+        "bits": 53,
+        "escala": 7.0,
+        "base": 1.1102230246251565e-16,
+        "exacta": true,
+        "firma": "ENTERO n=7 ventana=9007199254740992 exacta=True u=1.1102230246251565e-16 motor=python3.12·stdlib·float64",
+        "universo": "UNIVERSO DECLARADO: precision=53 bits | u_mach=1.1102230246251565e-16 | radix=2 | objeto=round-to-nearest-even | analizador=dirigido-hacia-fuera(nextafter) | subnormales=True | motor=python3.12·stdlib·float64"
+      }
+    },
+    {
+      "id": "tol_tol_no_finita",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": "nan",
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:NO_FINITA"
+      }
+    },
+    {
+      "id": "tol_negativa",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": -1.0,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:NEGATIVA"
+      }
+    },
+    {
+      "id": "tol_bits_fuera_rango",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": 54,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:BITS_FUERA_DE_RANGO"
+      }
+    },
+    {
+      "id": "tol_bits_negativo",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": -1,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:BITS_FUERA_DE_RANGO"
+      }
+    },
+    {
+      "id": "tol_universo_ajeno",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 5.960464477539063e-08,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:UNIVERSO_AJENO"
+      }
+    },
+    {
+      "id": "tol_rotulo_miente",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.5,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": true,
+          "firma": "VECTOR",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:ROTULO_MIENTE"
+      }
+    },
+    {
+      "id": "tol_firma_vacia",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "",
+          "universo": "UNIVERSO DECLARADO: vector"
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:FIRMA"
+      }
+    },
+    {
+      "id": "tol_universo_vacio",
+      "tipo": "tolerancia",
+      "entrada": {
+        "spec": {
+          "tol": 0.25,
+          "bits": 10,
+          "escala": 1.0,
+          "base": 1.1102230246251565e-16,
+          "exacta": false,
+          "firma": "VECTOR",
+          "universo": ""
+        }
+      },
+      "esperado": {
+        "ok": false,
+        "construccion_error": "TOL:UNIVERSO"
+      }
+    }
+  ]
+}

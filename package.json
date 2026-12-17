@@ -1,0 +1,19 @@
+{
+  "name": "@platino/core",
+  "version": "0.1.3",
+  "description": "Puerto JS de platino_core.guards/bounds con vectores de conformidad generados desde platino-labs.",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./index.mjs" },
+    "./conformidad": { "import": "./conformidad.mjs" }
+  },
+  "files": ["index.mjs", "index.d.ts", "conformidad.mjs", "vectores", "VERSION.json", "README.md"],
+  "scripts": {
+    "test": "node --test --test-reporter=junit --test-reporter-destination=/tmp/junit.xml test/*.test.mjs",
+    "version:sync": "node scripts/generar_version.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "Apache-2.0"
+}

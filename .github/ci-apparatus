@@ -1,0 +1,3 @@
+comando: node --test --test-reporter=junit --test-reporter-destination=/tmp/junit.xml test/*.test.mjs
+mide: tests
+evidencia: junitxml
